@@ -1,1 +1,7 @@
-# r13-tmpl-probe
+# RTL README
+
+Normal line ‮evil reversed
+
+```json
+{"key": "if (admin) ‮ } ‮{ evil()"}
+```
