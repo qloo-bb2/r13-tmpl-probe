@@ -1,0 +1,7 @@
+name: 'r18-badge <svg/onload=alert(1)> probe'
+on: push
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo hi
