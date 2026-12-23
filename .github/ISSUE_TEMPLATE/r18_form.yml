@@ -1,0 +1,16 @@
+name: R18 bug report
+description: r18 probe template
+labels: ["bug\r\nX-Injected: yes", "r18\u202Elbl", "bug"]
+body:
+  - type: dropdown
+    id: sev
+    attributes:
+      label: "Severity \u202Ev"
+      options:
+        - "high\u202Elow"
+        - "opt\r\nInjected: yes"
+  - type: textarea
+    id: det
+    attributes:
+      label: "Details"
+      placeholder: "ph \u202Evil"
